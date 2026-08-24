@@ -1,0 +1,8 @@
+- insert:
+    - id: tool-failure-circuit-breaker
+      name: dsh-tool-failure-circuit-breaker
+      config:
+        maxFailures: 2
+        include: []
+        exclude: []
+        errorPreviewChars: 300
